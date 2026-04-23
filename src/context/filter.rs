@@ -2,7 +2,7 @@ use crate::{
     Context, RedisModuleCommandFilter, RedisModuleCommandFilterCtx, RedisModuleString,
     RedisModule_CommandFilterArgDelete, RedisModule_CommandFilterArgGet,
     RedisModule_CommandFilterArgInsert, RedisModule_CommandFilterArgReplace,
-    RedisModule_CommandFilterArgsCount, RedisModule_CommandFilterGetClientId,
+    RedisModule_CommandFilterArgsCount,
     RedisModule_RegisterCommandFilter, RedisModule_UnregisterCommandFilter, ValkeyString,
 };
 use std::ffi::c_int;
